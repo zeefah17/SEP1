@@ -1,0 +1,27 @@
+# === Keil uVision build outputs ===
+Build/Output/
+
+# === Debugger config (machine-specific) ===
+Build/DebugConfig/
+
+# === User GUI layout (machine-specific) ===
+Build/*.uvguix.*
+
+# === Common Keil temp files ===
+*.axf
+*.hex
+*.htm
+*.map
+*.o
+*.d
+*.dep
+*.lnp
+*.iex
+*.crf
+*.bak
+*.tra
+
+# === Optional: OS junk ===
+.DS_Store
+Thumbs.db
+
